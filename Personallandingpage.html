@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nigel Jabali — Gamer Landing Page</title>
+  <meta name="description" content="Nigel Jabali — Gamer. Fun seeker. Kid with a passion for games!" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Press Start 2P', cursive;
+      background: radial-gradient(circle at center, #1b2735 0%, #090a0f 100%);
+      color: #fff;
+      text-align: center;
+      padding: 50px 20px;
+    }
+    h1 {
+      font-size: 24px;
+      color: #00ffcc;
+      text-shadow: 0 0 10px #00ffcc;
+    }
+    h2 {
+      font-size: 16px;
+      color: #00ffcc;
+      margin-top: 40px;
+    }
+    p {
+      font-size: 14px;
+      color: #ccc;
+    }
+    .avatar {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #00ffcc, #ff00ff);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 40px;
+      margin: 0 auto 20px;
+    }
+    .btn {
+      display: inline-block;
+      margin: 10px;
+      padding: 12px 20px;
+      border-radius: 8px;
+      background: #00ffcc;
+      color: #000;
+      text-decoration: none;
+      font-size: 12px;
+      transition: transform 0.2s;
+    }
+    .btn:hover {
+      transform: scale(1.05);
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+      font-size: 12px;
+      color: #ccc;
+    }
+    li {
+      margin: 8px 0;
+    }
+    footer {
+      margin-top: 40px;
+      color: #888;
+      font-size: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="avatar">🎮</div>
+  <h1>Hey, I'm Nigel!</h1>
+  <p>I'm a kid who loves games — playing, talking, and exploring them all day long!</p>
+  <p>Whether it's Roblox, Minecraft, Fortnite, or any cool game, you'll find me having fun!</p>
+  <div>
+    <a href="myfavoritegames.html" class="btn">My Favorite Games</a>
+    <a href="mygamestats.html" class="btn">My Game Stats</a>
+    <a href="myuser.html" class="btn">My user</a>
+  </div>
+
+  <section id="favorites">
+    <h2>Favorite Games</h2>
+    <p>🎮 Roblox</p>
+    <p>🧱 Minecraft</p>
+    <p>⚔️ Fortnite</p>
+    <p>🚗 Rocket League</p>
+  </section>
+
+  <section id="stats">
+    <h2>Game Stats</h2>
+    <p>🔥 Top kills in <strong>Blox Fruits</strong>: <span style="color:#00ffcc;">9 straight!</span></p>
+  </section>
+
+  <section id="achievements">
+    <h2>My Achievements</h2>
+    <ul>
+      <li>🏆 Reached 9 straight kills in Blox Fruits</li>
+      <li>💎 Built an awesome base in Minecraft</li>
+      <li>⚔️ Won a 1v1 in Fortnite</li>
+      <li>🚀 Scored 5 goals in Rocket League</li>
+      <li>🎮 Finished a full quest in Roblox Adventure</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Connect</h2>
+    <p>Want to be friends or play together? Ask your parents and contact me through their help!</p>
+  </section>
+
+  <footer>
+    <p>© <span id="year"></span> Nigel Jabali — Gamer Kid</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+<!doctype html>
+<html lang="en">
